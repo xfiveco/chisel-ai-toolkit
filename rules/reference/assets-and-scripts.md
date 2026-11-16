@@ -158,18 +158,20 @@ Autoplay, arrows, dots, scrollbar and the autoplay pause control are all **gener
 
 ### Customizing default arrows
 
-The framework renders text arrows in `.swiper-button` `::after`. To replace with custom icons:
+Swiper draws each arrow as an `svg` inside `.swiper-button`. To replace with custom icons, hide that `svg` and add yours:
 
 ```scss
 .swiper-button {
-  &::after {
-    content: none;
-  } // hide framework text arrow
+  svg {
+    display: none;
+  } // hide Swiper's arrow
   &::before {
     @include icon-svg('arrow-right');
   } // your icon
 }
 ```
+
+**Trap.** Hiding `::after` does nothing on Swiper 12 and newer, so you get two arrows. Only projects still on Swiper 11 or older (check `package.json`) draw the arrow as text in `::after`; there, hide it with `content: none` instead.
 
 ### Pagination
 

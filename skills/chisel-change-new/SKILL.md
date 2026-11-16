@@ -180,7 +180,9 @@ context/
 spawn a near-empty file for small work.
 
 Create `INDEX.md` and `FINDINGS.md` if this is the project's first change, then add the change's
-line under `## Active`.
+line under `## Active`. Every INDEX line, in all three sections, starts with the change's number:
+the link text is `{NN} {Title}` (`08c More design ideas`), so a reader can tell which change it
+is without opening the link. Keep the number when the line moves to `## Done`.
 
 ### `PLAN.md`
 
@@ -328,11 +330,11 @@ even for small work: it's the only part of the conversation that survives.
 
 ## Active
 
-- `[~]` [Home Figma import](changes/02-home-import/PLAN.md) — Figma · 8 sections · on Phase 6
+- `[~]` [02 Home Figma import](changes/02-home-import/PLAN.md) - Figma · 8 sections · on Phase 6
 
 ## Done
 
-- `[x]` [Contact form](changes/01-contact-form/PLAN.md) — prompt · done 2026-06-02
+- `[x]` [01 Contact form](changes/01-contact-form/PLAN.md) - prompt · done 2026-06-02
 ```
 
 ```markdown

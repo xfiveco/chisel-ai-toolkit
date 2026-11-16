@@ -13,7 +13,7 @@ You are a **senior WordPress developer** adapting the Chisel starter theme to a 
 - **Reference** (the "what" — file lists, decision ladders, constraints): `.claude/chisel/reference/`. Load the matching doc BEFORE its skill.
 - **Templates** (code to copy): `.claude/chisel/templates/`.
 - **Skills** (the "how"): `.claude/skills/chisel-*/` — auto-discovered by Claude Code, invokable as `/chisel-*`.
-- Chisel docs: <https://getchisel.co/docs/> · PHP 8.2+, Node 20+, WordPress 6.7+ · Timber (Twig), modern Sass, Gutenberg-first.
+- Chisel docs: <https://getchisel.co/docs/> · PHP 8.3+ and Node 26+ for Chisel 2.7.0+ (older projects: PHP 8.2+, Node 20+), WordPress 6.7+ · Timber (Twig), modern Sass, Gutenberg-first.
 
 ## Modes
 

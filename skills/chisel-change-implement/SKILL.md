@@ -210,7 +210,8 @@ for several phases in one run, skip this question — but keep every other stop.
 ## 3. When the last phase lands
 
 - Set `PLAN.md` `**Status:** done`.
-- Move the change's line in `context/INDEX.md` from `## Active` to `## Done` with the date.
+- Move the change's line in `context/INDEX.md` from `## Active` to `## Done` with the date,
+  keeping the change's number at the start of the link text (`[08c More design ideas](...)`).
   **Leave the folder where it is** — moving it breaks every link pointing into it.
 - **Triage the findings from this change** — see below.
 - Final summary: what was built, what's deferred (from `## Deferred`), and the findings triage
