@@ -82,6 +82,17 @@ compared with its before shot. Add mobile only where the change affects layout.
 **Review skipped** → there's no **Also shows** list. Open the changed page and any page with a
 before shot, and report the rest of the site as *not checked*.
 
+## Clean up
+
+Playwright MCP saves every screenshot, page snapshot and console log in `.playwright-mcp/` in the
+working folder. It is git-ignored, but it grows by hundreds of files a phase and nothing reads them
+afterwards.
+
+- **When:** at a phase's Stop 3, after the commit, and at a quick-fix batch's close-out. Never
+  mid-phase: the before and after shots are compared inside the phase.
+- **How:** `rm -rf .playwright-mcp`, plus any before shots saved elsewhere.
+- **Keeping a shot:** if the user wants one, copy it out of the folder first.
+
 ## What this catches that `chisel-verify` cannot
 
 - **Seeded page content.** Content pushed through MCP lives in the database, so the script never
@@ -125,6 +136,7 @@ When the tools weren't available: `Rendered: not checked — Playwright MCP unav
 - ❌ Screenshotting the homepage when the change landed on another page.
 - ❌ Opening only the changed page when the code review listed others.
 - ❌ Taking the before shots after building. (Then there's nothing to compare against.)
+- ❌ Closing a phase or a quick-fix batch with `.playwright-mcp/` still there.
 - ❌ Skipping the console read because the screenshot looked right.
 - ❌ Stopping the phase because Playwright MCP isn't installed. (It's optional. Say so and move on.)
 - ❌ Asking for the site URL again after it's in `INDEX.md`.

@@ -96,6 +96,8 @@ One commit per batch, not per item — unless the items are genuinely unrelated,
 
 Summarize: items fixed, items escalated (with why), files touched, the code review result (or `skipped`), and anything the user should check by eye.
 
+Then delete the browser tool's output: `rm -rf .playwright-mcp`, plus any before shots. → [browser-verification.md](.claude/chisel/reference/browser-verification.md#clean-up)
+
 ## Anti-patterns
 
 - ❌ Creating a new block/pattern/component "while I'm here". (That's `/chisel-change-new` — escalate.)

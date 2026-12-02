@@ -203,6 +203,8 @@ Once the user confirms, offer a commit — don't just make one.
 3. Append anything newly decided to `## Decisions`.
 4. Add a `## Log` line, biased toward what's next.
 5. Refresh the change's line in `context/INDEX.md`.
+6. Delete the browser tool's output: `rm -rf .playwright-mcp`, plus any before shots.
+   → [browser-verification.md](.claude/chisel/reference/browser-verification.md#clean-up)
 
 Then ask whether to continue to the next phase, or stop here. **Wait.** If the user asked up front
 for several phases in one run, skip this question — but keep every other stop.
